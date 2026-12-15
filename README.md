@@ -17,7 +17,7 @@
 ---
 
 ### Sobre mí
-- 🔭 Actualmente desarrollando **MyDesk**, un sistema web para la gestión integral de stock y ventas.
+- 🔭 Actualmente desarrollando **BULLS**, una página web para un emprendimiento.
 - 🌱 En constante aprendizaje de desarrollo web, arquitecturas modernas y herramientas en la nube.
 - 💡 Enfocado en crear aplicaciones prácticas, rápidas y con interfaces limpias.
 
